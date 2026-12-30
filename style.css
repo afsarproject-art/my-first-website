@@ -1,0 +1,226 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #202438;
+}
+
+.header {
+    background: #202b46;
+    color: white;
+    padding: 25px 7%;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-bottom: 6px;
+}
+
+.header p {
+    color: #cbd5e1;
+}
+
+.container {
+    max-width: 1200px;
+    width: 90%;
+    margin: 35px auto;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.stat-card,
+.form-section,
+.applications {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+.stat-card h3 {
+    font-size: 14px;
+    color: #737b90;
+    margin-bottom: 12px;
+}
+
+.stat-card h2 {
+    font-size: 30px;
+    color: #3455db;
+}
+
+.form-section,
+.applications {
+    margin-bottom: 25px;
+}
+
+.form-section h2,
+.applications h2 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+form,
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #dce1eb;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+    min-width: 140px;
+}
+
+input:focus,
+select:focus {
+    border-color: #3455db;
+}
+
+form input,
+form select {
+    flex: 1;
+}
+
+button {
+    border: none;
+    background: #3455db;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #233db0;
+}
+
+.filters {
+    margin-bottom: 20px;
+}
+
+.filters input {
+    flex: 1;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th, td {
+    padding: 15px 12px;
+    text-align: left;
+    border-bottom: 1px solid #edf0f5;
+    font-size: 14px;
+}
+
+th {
+    color: #737b90;
+    background: #f8f9fc;
+}
+
+.status {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.Applied {
+    background: #e5efff;
+    color: #2456b8;
+}
+
+.Interview {
+    background: #fff0d9;
+    color: #a45a00;
+}
+
+.Rejected {
+    background: #ffe6e6;
+    color: #c03939;
+}
+
+.Offer {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.delete-btn {
+    background: #dc3545;
+    padding: 8px 12px;
+}
+
+.delete-btn:hover {
+    background: #b42332;
+}
+
+.edit-btn {
+    background: #68758e;
+    padding: 8px 12px;
+    margin-right: 5px;
+}
+
+.edit-btn:hover {
+    background: #48546b;
+}
+
+#emptyMessage {
+    text-align: center;
+    padding: 20px;
+    color: #737b90;
+    display: none;
+}
+
+@media (max-width: 800px) {
+    .dashboard {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .container {
+        width: 94%;
+    }
+
+    .dashboard {
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 15px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    form input,
+    form select,
+    form button {
+        width: 100%;
+    }
+}
