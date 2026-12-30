@@ -4,16 +4,123 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Website</title>
+
+    <title>JobTrack - Application Manager</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>Welcome to My First Website!</h1>
-    <h2>My name is Afsar.</h2>
+    <header class="header">
+        <h1>JobTrack</h1>
+        <p>Manage your job applications</p>
+    </header>
 
-    <p>I am learning HTML, CSS and JavaScript.</p>
+    <main class="container">
 
-    <button>Click Me</button>
+        <section class="dashboard">
+            <div class="stat-card">
+                <h3>Total Applications</h3>
+                <h2 id="total">0</h2>
+            </div>
 
+            <div class="stat-card">
+                <h3>Applied</h3>
+                <h2 id="applied">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Interviews</h3>
+                <h2 id="interview">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Rejected</h3>
+                <h2 id="rejected">0</h2>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <h2>Add Job Application</h2>
+
+            <form id="jobForm">
+
+                <input
+                    type="text"
+                    id="company"
+                    placeholder="Company Name"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="position"
+                    placeholder="Job Position"
+                    required
+                >
+
+                <input
+                    type="date"
+                    id="date"
+                    required
+                >
+
+                <select id="status">
+                    <option value="Applied">Applied</option>
+                    <option value="Interview">Interview</option>
+                    <option value="Rejected">Rejected</option>
+                    <option value="Offer">Offer</option>
+                </select>
+
+                <button type="submit" id="submitBtn">
+                    Add Application
+                </button>
+
+            </form>
+        </section>
+
+        <section class="applications">
+
+            <h2>My Applications</h2>
+
+            <div class="filters">
+                <input
+                    type="search"
+                    id="search"
+                    placeholder="Search company..."
+                >
+
+                <select id="filter">
+                    <option value="All">All Status</option>
+                    <option value="Applied">Applied</option>
+                    <option value="Interview">Interview</option>
+                    <option value="Rejected">Rejected</option>
+                    <option value="Offer">Offer</option>
+                </select>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Company</th>
+                            <th>Position</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="jobList"></tbody>
+                </table>
+            </div>
+
+            <p id="emptyMessage">No applications found.</p>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
 </body>
 </html>
